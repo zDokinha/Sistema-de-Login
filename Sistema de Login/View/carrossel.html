@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../Static/css/style.css">
+
+    <title>Carrossel</title>
+</head>
+<body>
+    <div class="carrossel">
+        <div class="imagem-carrossel fade">
+            <div class="numberText">1 / 3</div>
+            <img src="../Static/imagens/natureza1.png" alt="Paisagem" style="width:100%">
+            <div class="textCarrossel">Imagem um</div>
+        </div>
+        <div class="imagem-carrossel fade">
+            <div class="numberText">2 / 3</div>
+            <img src="../Static/imagens/natureza2.png" alt="Paisagem" style="width:100%">
+            <div class="textCarrossel">Imagem dois</div>
+        </div>
+        <div class="imagem-carrossel fade">
+            <div class="numberText">3 / 3</div>
+            <img src="../Static/imagens/natureza3.png" alt="Paisagem" style="width:100%">
+            <div class="textCarrossel">Imagem três</div>
+        </div>
+        </div>
+        <button type="button" class="btn-anterior" onclick="plusSlides(-1)">❮</button>
+        <button type="button" class="btn-proximo" onclick="plusSlides(1)">❯</button>
+    </div>
+
+    <div style="text-align: center;">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+    </div>
+
+    <script src="../Static/js/script.js"></script>
+
+</body>
+</html>
